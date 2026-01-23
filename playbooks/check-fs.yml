@@ -1,0 +1,12 @@
+---
+- name: Проверка заполненности файловых систем
+  hosts: debian_servers
+  become: yes
+
+  roles:
+    - fs-usage-check
+
+  # При желании можно переопределить любые переменные роли здесь
+  # vars:
+  #   fs_critical_percent: 90
+  #   fs_always_show_report: true

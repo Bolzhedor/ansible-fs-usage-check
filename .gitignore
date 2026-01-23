@@ -1,0 +1,7 @@
+*.retry
+*.pyc
+__pycache__/
+*.vault
+*.log
+*.swp
+.DS_Store
