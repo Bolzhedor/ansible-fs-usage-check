@@ -1,7 +1,17 @@
+# Ansible
 *.retry
 *.pyc
 __pycache__/
 *.vault
 *.log
 *.swp
+
+# Редакторы и ОС
 .DS_Store
+*.swo
+*.swp
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.bak
